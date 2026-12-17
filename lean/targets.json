@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-005715-C604-MonochromaticUnionClosedFamiliesHaveSubexponentialGrowth",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "5585bce98f637bffd22c33851027ffed7cd5fc2bb1ca6ba72eefde643be9bf57",
+      "source": {
+        "revision": "c8f1a1aee1d31ebd77e3f7df3dac9c5e6cb979af",
+        "path": "README.md",
+        "sha256": "a3301750ee9330904bc102d8b56f603ad27006fb270a3dd9921ac37847adc64b",
+        "authors": [
+          "Paul Erdős",
+          "Stanislaw Ulam"
+        ],
+        "locator": "Section 6, printed page 39, first Erdős–Ulam paragraph, upper-growth conjecture beginning “From above we conjecture”.",
+        "prior_credit": "Paul Erdős and Stanislaw Ulam posed the conjecture. Deep Bhattacharjee, Priyabrata Mandal, and Ushashi Bhattacharya proved the growth comparison in Corollary 1.3 of their 2026 preprint. Mira Leung’s formal proof in Palomar also establishes this comparison as a conjunct."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is it true that for every real $\\varepsilon>0$ there is a threshold $n_0\\in\\mathbb N$, which may depend on $\\varepsilon$, such that every natural number $n>n_0$ satisfies\n$$F(n)<(1+\\varepsilon)^n\\,?$$",
+          "title": "Erdős–Ulam conjecture on subexponential growth of monochromatic union-closed families",
+          "value": "The statement fixes the strict subexponential bound on the worst-case guarantee. At each sufficiently large size it asserts the existence of a two-colouring whose monochromatic union-closed families all lie below the bound."
+        },
+        "zh": {
+          "statement": "是否对每个正实数 $\\varepsilon$ 都存在可依赖于 $\\varepsilon$ 的阈值 $n_0\\in\\mathbb N$，使得每个满足 $n>n_0$ 的自然数 $n$ 都有\n$$F(n)<(1+\\varepsilon)^n\\,?$$",
+          "title": "Erdős–Ulam 猜想：单色并封闭集族的亚指数上界",
+          "value": "该命题明确最坏染色情形下保证值的严格亚指数上界。对每个充分大的规模，都存在一种二染色，使其所有单色并封闭集族的大小均低于该上界。"
+        }
+      }
+    }
+  }
 }
